@@ -1,0 +1,10 @@
+Arduino IDE >= 1.8.x
+
+Adafruit ADXL345 Unified
+Adafruit Unified Sensor
+Adafruit NeoPixel
+PulseSensor Playground
+Adafruit GFX Library
+Adafruit SSD1306
+Wire (built-in)
+SoftwareSerial (built-in)
